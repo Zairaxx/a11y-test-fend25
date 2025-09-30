@@ -1,0 +1,33 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: #777; 
+}
+
+header {
+    background-color: #222;
+    color: #222;
+    padding: 20px;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav li {
+    display: inline;
+    margin-right: 15px;
+}
+
+.product-img {
+    width: 400px;
+    height: auto;
+}
+
+.buy-btn {
+    background-color: green;
+    color: green;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+}
