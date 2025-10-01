@@ -1,17 +1,19 @@
     body {
       font-family: Arial, sans-serif;
       background-color: #fff;
-      color: #888;
+      color: #222; /* Bra kontrast */
+      line-height: 1.6;
     }
 
     header {
       background-color: #333;
-      color: #333;
+      color: #fff; /* Tillräcklig kontrast */
       padding: 20px;
     }
 
     nav ul {
       list-style: none;
+      padding: 0;
     }
 
     nav li {
@@ -19,26 +21,49 @@
       margin-right: 15px;
     }
 
+    nav a {
+      color: #fff;
+      text-decoration: none;
+    }
+
+    nav a:focus,
+    nav a:hover {
+      text-decoration: underline;
+    }
+
     .hero {
-      background-image: url("banner.jpg");
+      background-image: url("https://via.placeholder.com/800x200");
       height: 200px;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #333;
+      color: #000; /* Texten har bra kontrast med bakgrunden */
       font-size: 28px;
+      background-color: #eee; /* fallback om bilden inte laddas */
     }
 
     .product {
       border: 1px solid #ccc;
       padding: 20px;
       margin: 10px;
+      max-width: 300px;
     }
 
     .buy-btn {
-      background-color: blue;
-      color: blue;
-      padding: 10px;
+      background-color: #0055cc;
+      color: #fff;
+      padding: 10px 15px;
       border: none;
+      border-radius: 4px;
       cursor: pointer;
+    }
+
+    .buy-btn:focus {
+      outline: 3px solid orange; /* Synlig fokus */
+    }
+
+    footer {
+      margin-top: 20px;
+      padding: 20px;
+      background-color: #f4f4f4;
     }

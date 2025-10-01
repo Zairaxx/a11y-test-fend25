@@ -2,45 +2,47 @@
 <html lang="sv">
 <head>
   <meta charset="UTF-8">
-  <title>Produkt 1</title>
- <link rel="stylesheet" href="produkt.css">
+  <title>Företaget AB – Produkt 1</title>
+  <link rel="stylesheet" href="produkt.css">
 </head>
 <body>
 
   <header>
-    <h3>Företaget AB</h3>
-    <nav>
+    <h1>Företaget AB</h1>
+    <nav aria-label="Huvudmeny">
       <ul>
-        <li><a href="./index.html">Hem</a></li>
-        <li><a href="#">Tjänster</a></li>
-        <li><a href="#">Kontakt</a></li>
+        <li><a href="/">Hem</a></li>
+        <li><a href="/tjanster">Tjänster</a></li>
+        <li><a href="/produkter">Produkter</a></li>
+        <li><a href="/kontakt">Kontakt</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-    <h1>Produkt 1</h1>
-    <img src="vacuum.jpg" class="product-img"> 
+    <h2>Produkt 1</h2>
+    <img src="vacuum.jpg" alt="Bild på Produkt 1" class="product-img">
 
-    <h4>Detaljer</h4>
-    <p>Klicka här för mer info: <a href="#">Läs mer</a></p>
+    <h3>Detaljer</h3>
+    <p>Läs mer om hur produkten fungerar på vår sida: <a href="/produkt1-detaljer">Produkt 1 – detaljer</a></p>
 
-    <h2>Specifikationer</h2>
+    <h3>Specifikationer</h3>
     <ul>
       <li>Färg: grön</li>
       <li>Storlek: medium</li>
-      <li>Pris: 299kr</li>
+      <li>Pris: 299 kr</li>
     </ul>
 
-    <button class="buy-btn"></button>
+    <button class="buy-btn" aria-label="Köp Produkt 1">🛒 Köp Produkt 1</button>
   </main>
 
   <footer>
     <form>
-        <h1>Kontakta oss</h1>
-      <input type="text" placeholder="E-post">
-      <button type="submit">Ok</button>
+      <label for="email">Prenumerera på vårt nyhetsbrev:</label><br>
+      <input type="email" id="email" name="email" placeholder="Email@email.se"><br><br>
+      <input type="submit" value="Prenumerera">
     </form>
+    <p>© 2025 Företaget AB</p>
   </footer>
 
 </body>

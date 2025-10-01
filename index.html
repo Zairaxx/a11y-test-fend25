@@ -2,46 +2,47 @@
 <html lang="sv">
 <head>
   <meta charset="UTF-8">
-  <title>Företaget AB</title>
-<link rel="stylesheet" href="style.css">
+  <title>Företaget AB – Officiell hemsida</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <h3>Företaget AB</h3> 
-    <nav>
+    <h1>Företaget AB</h1> <!-- Börjar med H1 -->
+    <nav aria-label="Huvudmeny">
       <ul>
-        <li><a href="#">Hem</a></li>
-        <li><a href="#">Tjänster</a></li>
-        <li><a href="#">Kontakt</a></li>
+        <li><a href="/">Hem</a></li>
+        <li><a href="/tjanster">Tjänster</a></li>
+        <li><a href="/kontakt">Kontakt</a></li>
       </ul>
     </nav>
   </header>
 
-  <section class="hero">
+  <section class="hero" role="img" aria-label="Bannerbild med texten 'Välkommen till vår hemsida'">
     Välkommen till vår hemsida!
   </section>
 
   <main>
-    <h1>Produkter</h1>
+    <h2>Produkter</h2>
     <div class="product">
-      <img src="vacuum.jpg" width="200">
-      <h4>Produkt 1</h4>
-      <p>Klicka här för mer info: <a href="./produkt.html">Läs mer</a></p>
-      <button class="buy-btn"></button> 
+      <img src="vacuum.jpg" alt="Produkt 1 – bild på exempelprodukt" width="200">
+      <h3>Produkt 1</h3>
+      <p>Läs mer om vår första produkt: <a href="/produkt.html">Produkt 1 – detaljer</a></p>
+      <button class="buy-btn" aria-label="Köp Produkt 1">🛒 Köp Produkt 1</button>
     </div>
 
     <div class="product">
-      <img src="vacuum.jpg" width="200">
-      <h2>Produkt 2</h2>
-      <p>Lorem ipsum dolor sit amet</p>
-      <button class="buy-btn">Köp</button>
+      <img src="vacuum.jpg" alt="Produkt 2 – bild på exempelprodukt" width="200">
+      <h3>Produkt 2</h3>
+      <p>En av våra mest populära produkter.</p>
+      <button class="buy-btn" aria-label="Köp Produkt 2">🛒 Köp Produkt 2</button>
     </div>
   </main>
 
   <footer>
     <p>© 2025 Företaget AB</p>
     <form>
-      <input type="text" placeholder="E-post">
+      <label for="email">Prenumerera på vårt nyhetsbrev:</label><br>
+      <input type="email" id="email" name="email"><br><br>
       <input type="submit" value="Skicka">
     </form>
   </footer>
