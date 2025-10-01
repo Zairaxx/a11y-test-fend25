@@ -32,14 +32,19 @@
     }
 
     .hero {
-      background-image: url("https://via.placeholder.com/800x200");
+      background-image: url("banner.jpg");
       height: 200px;
       display: flex;
       align-items: center;
       justify-content: center;
-      color: #000; /* Texten har bra kontrast med bakgrunden */
+      color: #fff; /* Texten har bra kontrast med bakgrunden */
       font-size: 28px;
       background-color: #eee; /* fallback om bilden inte laddas */
+    }
+
+    .hero span {
+      background-color: #000;
+      padding:8px;
     }
 
     .product {
