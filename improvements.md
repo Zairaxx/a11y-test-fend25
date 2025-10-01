@@ -9,7 +9,6 @@ Navigering: <nav> med aria-label. Länkar har tydlig hover/fokus.
 Hero-sektion: Markerad med role="img" + aria-label för att beskriva bakgrundsbilden.
 
 
-
 Förbättringar
 
 - Rubrikstruktur: Börjar med <h1> i headern (företagsnamn), sedan <h2> för produktnamn, och <h3> för underrubriker.
